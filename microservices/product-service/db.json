@@ -1,0 +1,14 @@
+{
+    "products" : [
+        {
+            "id": 1,
+            "name": "Laptop",     
+            "price": 8000   
+        },
+        {     
+            "id": 2,     
+            "name": "Mouse",     
+            "price": 150   
+        }
+    ]
+}

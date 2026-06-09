@@ -1,0 +1,14 @@
+version: '3'
+
+services:
+   command-service:
+     build: ./microservices/command-service
+     container_name: command-service
+     ports:
+      - "3001:3001"
+
+   product-service:
+     build: ./microservices/product-service
+     container_name: product-service
+     ports:
+      - "3002:3002"
